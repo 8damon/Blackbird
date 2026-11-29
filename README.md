@@ -5,6 +5,8 @@
 
 **Hypervisor-backed malware analysis & intelligence**
 
+<img width="2307" height="1354" alt="brave-SIKU_D30-M11-Y2026_bde7b9e44" src="https://github.com/user-attachments/assets/0db3c9d7-5b67-448b-97b7-449422978417" />
+
 ![Status](https://img.shields.io/badge/STATUS-ALPHA-8957e5?style=for-the-badge)
 ![Development](https://img.shields.io/badge/DEVELOPMENT-ACTIVE-238636?style=for-the-badge)
 ![Roadmap](https://img.shields.io/badge/ROADMAP-2027-1f6feb?style=for-the-badge)

@@ -1,3 +1,35 @@
+Copyright (c) 2026 RYFTENIUS. All rights reserved.
+https://ryftenius.com/
+
+1. Ownership and scope
+
+Blackbird is developed and published under the RYFTENIUS name. The copyright
+holder of Blackbird's original, first-party source code, documentation,
+designs, and other original project material (the "Blackbird Material") uses
+RYFTENIUS as its public trading name. "8damon" is a member of the RYFTENIUS
+project team and is not an additional licensor under this notice.
+
+This notice covers only rights the copyright holder owns or can license. It
+does not relicense third-party material or components governed by a separate
+licence file. The applicable separate licence and required notices continue
+to govern those components.
+
+2. Limited permission to view and study
+
+You may view and study the Blackbird Material as displayed in this public
+repository, including technical copies incidental to ordinary viewing.
+GitHub's Terms of Service separately permit certain viewing and forking
+within GitHub; this notice does not narrow those platform rights. A fork
+does not receive a licence to modify, run, or redistribute the Blackbird
+Material beyond those platform rights.
+
+3. Rights reserved
+
+No other copyright, patent, trademark, or other intellectual-property
+licence is granted by publication, access, possession, or this notice.
+Subject to sections 2 and 5 and GitHub's Terms of Service, prior express
+written permission is required to make a standalone download or clone,
+compile, execute, test, modify, adapt, translate, create derivative works
 from, publish, distribute, redistribute, sublicense, host, supply, lend,
 rent, sell, resell, or otherwise exploit the Blackbird Material, in source
 or binary form. This notice does not authorize submission of modified copies

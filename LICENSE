@@ -1,185 +1,57 @@
-© 2026 RYFTENIUS / 8damon
+from, publish, distribute, redistribute, sublicense, host, supply, lend,
+rent, sell, resell, or otherwise exploit the Blackbird Material, in source
+or binary form. This notice does not authorize submission of modified copies
+as contributions or pull requests.
 
-Licensed under the PolyForm Noncommercial 1.0.0 license with the
-Blackbird Defensive Use Addendum below.
+Written permission must identify the permitted material and acts and be
+issued by the rights holder or an authorized representative. Silence, a
+public repository, an issue response, or receipt of a copy is not permission.
 
-You may use, study, modify, and share this software only for noncommercial,
-authorized, defensive security purposes. Commercial use requires prior written
-permission. Any use outside the defensive scope below is not a permitted purpose
-under this license.
+4. Defensive-use restriction
 
-Required Notice: © 2026 RYFTENIUS / 8damon
+Any permission granted by this notice is limited to lawful, authorized
+defensive study. This section grants no right to run or deploy Blackbird.
+Where a separate written licence expressly incorporates this Defensive Use
+Addendum, the permission under that licence must not be exercised for:
 
-# Blackbird Defensive Use Addendum
+* unauthorized access to, monitoring of, control of, persistence on, or
+  interference with another person's system, account, network, device,
+  service, or data;
+* intrusion campaigns, cyber command and control, credential or data theft,
+  extortion, destructive activity, or deployment without the system owner's
+  explicit authorization;
+* development, testing, validation, or improvement of malware, evasion,
+  stealth, persistence, anti-analysis, bypass, or post-exploitation
+  capabilities for unauthorized activity; or
+* operation as an unauthorized remote-access tool, implant, loader,
+  dropper, botnet component, exploit-delivery mechanism, or surveillance
+  system.
 
-Blackbird is a defensive software reverse-engineering (SRE) / IDS-style malware
-analysis and endpoint instrumentation system. It is provided for authorized
-security research, malware reverse engineering, incident response, detection
-engineering, lab validation, and defensive education.
+No permission is granted for an activity requiring legal or regulatory
+authorization that the actor does not possess. A separate licence must
+expressly incorporate this addendum for it to control that licence; this
+notice alone does not rewrite another agreement.
 
-For this distribution, "permitted purpose" means a noncommercial purpose that is
-also authorized, defensive, and lawful. The permissions in the PolyForm
-Noncommercial License below apply only to those permitted purposes.
+5. Existing and independent rights
 
-You may not use, modify, distribute, operate, or publish derivative works of this
-software for any of the following purposes:
+This notice governs distributions that expressly include it. It does not
+retroactively withdraw rights validly granted under an earlier licence,
+change an existing written agreement, restrict third-party material under
+its own licence, or override rights that applicable law does not allow the
+rights holder to exclude. Recipients must assess the licence applicable to
+the particular copy and component they obtained.
 
-- unauthorized access to, monitoring of, control of, persistence on, or
-  interference with any third-party system, account, network, device, service,
-  or data;
-- offensive cyber operations, intrusion campaigns, cyber command and control,
-  credential theft, data theft, extortion, destructive activity, or deployment
-  against systems without explicit authorization;
-- developing, testing, validating, or improving malware, evasion, stealth,
-  persistence, anti-analysis, bypass, or post-exploitation capabilities for
-  unauthorized activity;
-- operating the software as a remote access tool, implant, loader, dropper,
-  botnet component, exploit delivery mechanism, or unauthorized surveillance
-  system;
-- removing, weakening, or misrepresenting this addendum, required notices,
-  safety warnings, or defensive-use limitations when sharing the software or
-  derivative works.
+6. Enforcement
 
-You are responsible for complying with all applicable laws, sanctions,
-export-control requirements, government procurement rules, organizational
-policies, and authorization boundaries before using, modifying, distributing,
-exporting, supplying, or publishing this software or related technical
-information. No license is granted for any use that requires a permit,
-authorization, approval, or exemption that you do not have.
+RYFTENIUS reserves the right to pursue applicable copyright remedies,
+including platform notice-and-takedown procedures for infringing copies.
 
-If any term in the PolyForm Noncommercial License appears to permit a broader
-use than this addendum, this addendum narrows the permission for this
-distribution. All other PolyForm Noncommercial terms continue to apply.
+7. No warranty
 
-# PolyForm Noncommercial License 1.0.0
+To the maximum extent permitted by applicable law, the Blackbird Material is
+provided "as is" and without warranties. The rights holder disclaims
+liability arising from access to or use of the Blackbird Material to the
+maximum extent permitted by applicable law. Nothing here excludes a right or
+remedy that cannot lawfully be excluded.
 
-<https://polyformproject.org/licenses/noncommercial/1.0.0>
-
-## Acceptance
-
-In order to get any license under these terms, you must agree
-to them as both strict obligations and conditions to all
-your licenses.
-
-## Copyright License
-
-The licensor grants you a copyright license for the
-software to do everything you might do with the software
-that would otherwise infringe the licensor's copyright
-in it for any permitted purpose.  However, you may
-only distribute the software according to [Distribution
-License](#distribution-license) and make changes or new works
-based on the software according to [Changes and New Works
-License](#changes-and-new-works-license).
-
-## Distribution License
-
-The licensor grants you an additional copyright license
-to distribute copies of the software.  Your license
-to distribute covers distributing the software with
-changes and new works permitted by [Changes and New Works
-License](#changes-and-new-works-license).
-
-## Notices
-
-You must ensure that anyone who gets a copy of any part of
-the software from you also gets a copy of these terms or the
-URL for them above, as well as copies of any plain-text lines
-beginning with `Required Notice:` that the licensor provided
-with the software.  For example:
-
-> Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
-
-## Changes and New Works License
-
-The licensor grants you an additional copyright license to
-make changes and new works based on the software for any
-permitted purpose.
-
-## Patent License
-
-The licensor grants you a patent license for the software that
-covers patent claims the licensor can license, or becomes able
-to license, that you would infringe by using the software.
-
-## Noncommercial Purposes
-
-Any noncommercial purpose is a permitted purpose.
-
-## Personal Uses
-
-Personal use for research, experiment, and testing for
-the benefit of public knowledge, personal study, private
-entertainment, hobby projects, amateur pursuits, or religious
-observance, without any anticipated commercial application,
-is use for a permitted purpose.
-
-## Noncommercial Organizations
-
-Use by any charitable organization, educational institution,
-public research organization, public safety or health
-organization, environmental protection organization,
-or government institution is use for a permitted purpose
-regardless of the source of funding or obligations resulting
-from the funding.
-
-## Fair Use
-
-You may have "fair use" rights for the software under the
-law. These terms do not limit them.
-
-## No Other Rights
-
-These terms do not allow you to sublicense or transfer any of
-your licenses to anyone else, or prevent the licensor from
-granting licenses to anyone else.  These terms do not imply
-any other licenses.
-
-## Patent Defense
-
-If you make any written claim that the software infringes or
-contributes to infringement of any patent, your patent license
-for the software granted under these terms ends immediately. If
-your company makes such a claim, your patent license ends
-immediately for work on behalf of your company.
-
-## Violations
-
-The first time you are notified in writing that you have
-violated any of these terms, or done anything with the software
-not covered by your licenses, your licenses can nonetheless
-continue if you come into full compliance with these terms,
-and take practical steps to correct past violations, within
-32 days of receiving notice.  Otherwise, all your licenses
-end immediately.
-
-## No Liability
-
-***As far as the law allows, the software comes as is, without
-any warranty or condition, and the licensor will not be liable
-to you for any damages arising out of these terms or the use
-or nature of the software, under any kind of legal claim.***
-
-## Definitions
-
-The **licensor** is the individual or entity offering these
-terms, and the **software** is the software the licensor makes
-available under these terms.
-
-**You** refers to the individual or entity agreeing to these
-terms.
-
-**Your company** is any legal entity, sole proprietorship,
-or other kind of organization that you work for, plus all
-organizations that have control over, are under the control of,
-or are under common control with that organization.  **Control**
-means ownership of substantially all the assets of an entity,
-or the power to direct its management and policies by vote,
-contract, or otherwise.  Control can be direct or indirect.
-
-**Your licenses** are all the licenses granted to you for the
-software under these terms.
-
-**Use** means anything you do with the software requiring one
-of your licenses.
-
+For licensing enquiries: security@ryftenius.com
